@@ -1,0 +1,2 @@
+# Mini-File-Upload-App
+With this application, you will be able to easily transfer your files from one computer to another without needing tools such as USB drives. 
