@@ -1,0 +1,32 @@
+## Visual Studio / .NET build output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## NuGet packages
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+## Others
+*.class
+*.tmp
+*.bak
+*.swp
+*.DS_Store
